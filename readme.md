@@ -90,13 +90,11 @@ Commit and push your work at regular intervals, such as daily or after significa
 
 This project must be completed individually and follow the Academic Honesty policy of the syllabus (section 12.7) and all AUCA policies:
 
-- The use of artificial intelligence, including generative AI tools and coding agents, to complete any part of the project is strictly and explicitly prohibited.
 - Group work, collaboration with peers, and seeking help from other students are prohibited. You may seek help only from instructors, TAs, and WARC tutors.
 - Do not submit code written by others as your own, including modified code (renamed variables, restructured logic). Cite every outside source of code, algorithms, designs, and assets (see Attachments).
 
 The student whose work was copied faces the same consequences as the student who copied it.
 
-If you are suspected of using AI, you will be asked to perform a similar task and answer related questions in a supervised setting. If you fail to do so convincingly, the work is treated as AI-generated. The first instance results in a zero for the project and a report to the Registrar's Office; the second results in an F for the course.
 
 ## Project Setup Notes
 
